@@ -1,0 +1,81 @@
+
+
+1.Problem statement
+2.Data collection(databases)
+3.EDA(Exploratory Data Analysis)
+- Missing
+- Data valid
+- Duplicate
+- outlirers
+- Data visualization
+4.Feature engineering(feature selection)
+5.Data Transformation
+- Encoding
+- Scaling
+6.Model Training
+7.Evaluation(Accuracy)
+8.Hyperparameter Tuning
+9.Deployment - user friendly
+
+
+EDA(EXPLORATORY DATA ANALYSIS)
+ 
+Data Validity
+Types of validity:-
+- Data Type - To check the data type of column
+- Range - check the valid range using desc function
+- Set membership validity - check the values are valid or not using unqiue value.
+
+Data Cleaning
+Identifying and correcting errors
+Steps:- 
+1.Remove duplicate records
+2.Handle Missing value(remove or replace)
+3.Correct Data Type
+4.Handle Outliers
+5.Remove Irrelevent Data(remove unnecessory column)
+
+Missing Value Imputation
+Filling in missing value
+Rules:- 
+Rule 1:- If the missing values are between 0 to 10% -> Remove Rows
+Rule 2:- If the missing values are between 10 to 50% -> Replace Values
+Rule 3:- If the missing values are >50% -> Remove the entire column
+
+
+Outliers
+
+Dealing with Outliers
+3R rule is apply
+Remove - less & valid
+Replace - moderate,invalid using capping/winsorization
+Retain - valid
+
+Correlation
+Measures the strength and direction of linear relationship between two variable.
+def.cor is function in pandas to find correlation
+
++ ve direction
+0 to 0.3 - weak
+0.3 to 0.7 - moderate
+> 0.7 - High
+
+0 - no relation
+
+- ve 
+0 to -0.3 - Weak
+-0.3 to -0.7 - moderate
+< -0.7 - high
+
+Data Transformation
+Step in EDA to prepare raw data for better modeling,visualization.
+
+1.Encoding categorical variables
+2.Scaling & Normalization
+
+
+
+
+
+
+
